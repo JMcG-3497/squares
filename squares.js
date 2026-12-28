@@ -1,6 +1,14 @@
 let squareArea = document.querySelector("#squarearea");
 let squareCount = parseInt(Math.random()*21)+30; //30-50
 document.querySelector('#add').onclick = addSquare;
+document.querySelector('#changeColors').onclick = changeColors;
+
+function changeColors(){
+    let squares = document.querySelectorAll(".square");
+    squares.forEach(square => {
+        square.style.backgroundColor = getRandomColor();
+    });
+}
 
 function addSquare(){
     let square = document.createElement("div");
