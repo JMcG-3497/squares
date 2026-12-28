@@ -19,9 +19,11 @@ function addSquare(){
     squareArea.append(square);
 }
 
-
-for(let i = 0; i < squareCount; i++){
-    addSquare();
+window.onload = function() {
+    let squareCount = parseInt(Math.random()*21)+30; //30-50
+    for(let i = 0; i < squareCount; i++){
+        addSquare();
+    }
 }
 
 function getRandomColor(){
